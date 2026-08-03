@@ -1,0 +1,8 @@
+PS C:\Users\rieee\Documents\Terminal-Mahir.Dev> whoami
+azkabachri\rieee
+PS C:\Users\rieee\Documents\Terminal-Mahir.Dev> pwd
+
+Path                                       
+----                                       
+C:\Users\rieee\Documents\Terminal-Mahir.Dev
+
